@@ -80,7 +80,7 @@ No additional installation is required.
 Add your calculator screenshots here:
 
 ```markdown
-![CalcPro Preview](screenshots/calculator.png)
+![CalcPro Preview](calculator.png)
 ```
 
 ## 🎯 Project Goals
